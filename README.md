@@ -1,15 +1,19 @@
-# Mineração de Dados - E-commerce Olist 📊
+# 📊 Mineração de Dados e Análise Geográfica (E-commerce Olist)
 
-Este projeto consiste na mineração e análise de dados do ecossistema de e-commerce da Olist utilizando a linguagem **R**. 
+Este projeto realiza uma análise profunda do ecossistema de vendas da Olist, focando em comportamento geográfico e métricas financeiras.
 
-## 💡 Principais Insights de Negócio
-O comportamento de compra não respeita divisões geográficas tradicionais ou fronteiras estaduais puras. O consumo digital acompanha cirurgicamente a **densidade demográfica**. Os clusters massivos conectados nos eixos metropolitanos provam que estratégias de marketing e posicionamento de Centros de Distribuição (Logística) devem ser orientadas por manchas urbanas e faixas de CEP de alta concentração.
+## 🚀 Melhorias Técnicas Implementadas
+O projeto foi refatorado para seguir boas práticas de **Engenharia de Dados**, incluindo:
+- **Reprodutibilidade:** Uso de semente fixa (`set.seed`) para amostragem fiel.
+- **Integridade de Dados:** Travas de segurança (`stopifnot`) para evitar duplicidade em Joins.
+- **Eficiência:** Amostragem estatística sem reposição (`replace = FALSE`) garantindo a densidade demográfica real no mapa.
+- **Análise Estatística:** Cálculo do Índice HHI (Concentração de Mercado) e análise de outliers no ticket médio.
 
-## 🛠️ Tecnologias Utilizadas
-* **R** (v4.5.3)
-* **tidyverse** (`dplyr`, `readr`, `ggplot2`)
+## 📈 Insights de Negócio
+- Identificação de clusters de consumo por densidade demográfica.
+- Ranking de faturamento consolidado por Estado.
+- Auditoria de qualidade com apenas 0.28% de perda na base de geolocalização.
 
-## 📊 Visualização Geográfica
-Após cruzar as bases volumosas de clientes e geolocalização, plotei a distribuição espacial dos pedidos. O formato do Brasil é desenhado puramente através das coordenadas de latitude e longitude:
-
-![Mapa de Distribuição Geográfica](mapa_demografico_olist.png)
+## 🛠️ Tecnologias
+- R Language
+- Tidyverse (dplyr, ggplot2, readr)
